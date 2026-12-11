@@ -4,9 +4,9 @@ title: Glimmart Terms of Use
 
 # Glimmart: AR Drawing & Sketch — Terms of Use
 
-**Effective date:** 22 November 2026
+**Effective date:** 11 December 2026
 
-By installing or using Glimmart, you agree to these terms. If you do not agree, please do not use the app.
+By installing or using Glimmart on iPhone or Android, you agree to these terms. If you do not agree, please do not use the app.
 
 ## 1. Using Glimmart
 
@@ -44,14 +44,18 @@ Glimmart is provided **"as is" and "as available"**, without warranties of any k
 
 To the fullest extent the law allows, the developer is not liable for any indirect, incidental or consequential loss, or for loss of data or content, arising from your use of the app. Because your drawings and photos are stored on your phone, please keep your own backups of anything important. Nothing in these terms limits any rights you have under the law that cannot be limited.
 
-## 9. Ending use
+## 9. Apple App Store
+
+If you download Glimmart from the Apple App Store, these terms are between you and the developer, not Apple. Apple's standard Licensed Application End User License Agreement also applies. Apple has no obligation to provide maintenance or support for the app, and is not responsible for any claim relating to it. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them against you.
+
+## 10. Ending use
 
 You can stop using Glimmart at any time by uninstalling it. We may suspend or end access if these terms are broken.
 
-## 10. Changes to these terms
+## 11. Changes to these terms
 
 We may update these terms. The effective date at the top shows the latest version. Continuing to use the app after a change means you accept the updated terms.
 
-## 11. Contact
+## 12. Contact
 
 Questions about these terms: **amilokma762@gmail.com**
